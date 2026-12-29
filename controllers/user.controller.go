@@ -6,7 +6,7 @@ import (
 
 	"github.com/gofiber/fiber/v2"
 )
-
+//ABCDEFG
 func CreateUser(c *fiber.Ctx) error {
 	db := database.DB
 	var user m.UserProfile
