@@ -83,7 +83,7 @@ func UpdateUser(c *fiber.Ctx) error {
 
 	return c.Status(fiber.StatusOK).JSON(existing)
 }
-
+///dadasd
 func DeleteUser(c *fiber.Ctx) error {
 	db := database.DB
 	id := c.Params("id")
